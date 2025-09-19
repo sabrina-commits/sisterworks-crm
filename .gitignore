@@ -1,0 +1,12 @@
+﻿# Salesforce / VS Code
+.sfdx/
+.vscode/
+*.log
+npm-debug.log*
+coverage/
+.idea/
+.DS_Store
+
+# Local auth files (never commit)
+.config/
+**/orgs/
